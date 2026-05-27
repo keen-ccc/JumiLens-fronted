@@ -32,3 +32,8 @@ declare module '*.avif' {
     const path: string;
     export default path;
 }
+
+declare module '*.glsl' {
+  const value: string;
+  export default value;
+}
